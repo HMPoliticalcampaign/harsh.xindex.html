@@ -1,0 +1,6 @@
+{
+  "name": "PCampaign",
+  "description": "Political Campaign — Offline-first Indian electoral data management across all 28 States, 8 Union Territories, Lok Sabha, Vidhan Sabha, Panchayat, Municipal, and Village records, directed by HM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
